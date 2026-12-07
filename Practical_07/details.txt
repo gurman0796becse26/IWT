@@ -2,4 +2,4 @@ Experiment No. 7.
 
  
 
-Aim: To enhance the registration form using required, pa
+Aim: To enhance the registration form using required, pattern, min, max, minlength, maxlength, email and other HTML5 validation attributes. 
