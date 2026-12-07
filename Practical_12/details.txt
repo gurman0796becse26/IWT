@@ -1,0 +1,7 @@
+Experiment No. 12. 
+
+ 
+
+Aim: To demonstrate element, class, ID, attribute and combined selectors along with specificity and inheritance. 
+
+ 
